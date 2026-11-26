@@ -122,7 +122,7 @@ The phases of a time frame are:
 * perceiving    - integrate current and past observations into terminated, updated and new percepts
 * feeling          - assign a normative value (from worst to best feeling) to each percept
 * acting           - formulate, accept and prioritize goals to impact strongly felt percepts, make plans to achieve goals and execute them
-* assessing        - evaluate causal theory and request new one if unsatisfactory, evaluate executed plans as affordances from whether and when their goals were achieved, abandon stale goals, update and diffuse wellbeing fullness (create cognitive glue), mitosis/apoptosis
+* assessing        - evaluate causal theory and request new one if unsatisfactory, evaluate executed plans as affordances from whether and when their goals were achieved, abandon stale goals, update and diffuse wellbeing fullness (create cognitive glue), mitosis/death
 
 ```mermaid
 ---

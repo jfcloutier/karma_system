@@ -34,7 +34,7 @@ Stress makes a CA more *plastic*. When stressed, it is more likely to:
 * temporarily ignore acquired affordance habits
 * temporarily ignore strongly held percepts and act instead on other percepts
 * lower its threshold for action
-* trigger its mitosis (birthing a new CA) or apoptosis (removing itself from the SOM)
+* trigger its mitosis (birthing a new CA) or death (removing itself from the SOM)
 
 ## Measures of wellbeing
 

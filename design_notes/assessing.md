@@ -14,8 +14,8 @@ When doing the `assessing` phase of its lifecycle, a CA
 * scores affordances (remembered executed plans) to reflect the likelihood of the plans being responsible for achieving their goals
 * forgets old or useless affordances
 * decides whether to get an initial or a replacement causal theory
-* Updating wellbeing by healing and diffusing surplus fullness to its entourage (umwelt and parents)
-* asks the SOM to carry out the next life event, if any (apoptosis, replication, division, or simply going on)
+* updates wellbeing by healing and diffusing surplus fullness to its entourage (umwelt and parents)
+* select the next life event and carries it out: death, replication (making a copy), division (partitioning), elevating (starting a new layer), or none (going on)
 
 ### Abandoning the current intent
 
@@ -74,13 +74,15 @@ When sharing wellbeing, a CA:
 
 ### Triggering life event
 
-Ask SOM to trigger the next life event: apoptosis (self termination), replication, division, or none
+At the end of the assessing phase, a CA decides on its next life event: death, replication, division, elevation, or none.
 
-If there's a life event, wait for the SOM to realize it; there might be no `begining` phase to go back to.
+If there's a life event to carry out, the CA carries it out.
 
-Apoptosis distributes fullness to parents and umwelt equally.
+If death is selected, the CA distributes fullness to parents and umwelt equally before dying.
 
-Replication/division divides fullness equally, integrity is copied, engagement starts full for new CAs.
+Replication/division divides fullness equally, integrity is copied, engagement starts empty for new CAs.
+
+Elevation starts with complete fullness (obtained from the current top layer CAs), complete integrity amd empty engagement.
 
 ## Detecting goal achievement
 

@@ -28,15 +28,15 @@ Stress makes a CA more *plastic*. When stressed, it is more likely to:
 * temporarily ignore aquired habits (e.g. affordances)
 * temporarily ignore strongly held experiences, to act instead on other experiences
 * lower its threshold for action
-* trigger its mitosis or apoptosis
+* trigger its mitosis or death
 
-## Mitosis and apoptosis
+## Mitosis and death
 
 *The concept of "meta-cognition actors" is retired.*
 
-The SOM grows and shrinks, exploring a space of configurations, searching for competent (life-sustaining) configurations. The SOM grows via "mitosis" (CA birth) and shrinks via "apoptosis" (CA death).
+The SOM grows and shrinks, exploring a space of configurations, searching for competent (life-sustaining) configurations. The SOM grows via "mitosis" (CA birth) and shrinks via "death" (CA death).
 
-CAs beget other CAs (mitosis) and CAs remove themselves (apoptosis) all on their own. "Meta-cognition" actors are no longer required or involved.
+CAs beget other CAs (mitosis) and CAs remove themselves (death) all on their own. "Meta-cognition" actors are no longer required or involved.
 
 ### Mitosis
 
@@ -88,9 +88,9 @@ The probability that it accepts goes down:
 * the more it participates in umwelts already (it converges to 0 rather quickly)
 * the lower its wellbeing, modulated up by stress
 
-### Apoptosis
+### death
 
-At the end of its current timeframe, a CA at level L might undergo apoptosis (remove itself from the SOM), with a probability inversely proportional to the CA's fullness, modulated up by stress:
+At the end of its current timeframe, a CA at level L might undergo death (remove itself from the SOM), with a probability inversely proportional to the CA's fullness, modulated up by stress:
 
 If:
 

@@ -21,30 +21,28 @@ This is work in progress. Coding these principles as rules and experimenting wit
 
 ## Morphogenesis rules
 
-The collective is shaped by participating in its environment via a robot embodiment. It is composed of two kinds of Cognition Actors, static and dynamic. Only dynamic Cognition Actors in the collective are subject to morphogenetic forces. Static Cognition Actors are unchanging. They make up the first layer of a collective and mediate with the robot's sensors and motors. A collective of Cognition Actors evolves by adding and removing dynamic Cognition Actors in layers above.
+The collective is shaped by participating in its environment via a robot embodiment. It is composed of two kinds of Cognition Actors, static and dynamic. Only dynamic Cognition Actors in the collective are subject to morphogenetic forces. Static Cognition Actors are unchanging. They make up the first layer of a collective and mediate with the robot's sensors and motors. A collective of Cognition Actors evolves by adding and removing dynamic Cognition Actors (dCAs) in layers above.
 
-A dCA experiences stress if any of its wellbeing measures (fullness, integrity and engagement) is low or is falling. Stress eventually diffuses throughout the collective.
+A dCA experiences stress if any of its wellbeing measures of fullness or integrity is low or is falling. Stress eventually diffuses throughout the collective (via the diffusion of fullness).
 
 The following rules are for the creation, replication, division and death of dynamic Cognition Actors (dCAs).
 
-* A dCA is created and added to a new layer of a collective of CAs when the previously top layer is the static layer or it has stopped dividing and is under too much stress.
+* A stem dCA (one with the entire layer below as its umwelt) is created and added to the static layer at activation. A stem dCA is added above a dynamic layer whenever dCAs in that layer have stopped dividing and collectively have enough disposable fullness to fully supply the new, higher level dCA.
 
-* The more abstract a layer (the number of layers below it), the longer the timeframes of its dCAS and the lesser their sensitivity to stress.
+* The more abstract a layer (the number of layers below it), the slower it adds a new layer above itself. That's because they have longer lifecycles but mostly because it takes longer for fullness ingressing at the static layer to diffuse all the way up. A layer needs to be well-stocked for a new layer above to be started.
 
 * The first dCA on a new layer has the entire layer below as its umwelt (it is a "stem" dCA).
 
-* A dCA replicates (makes an identical copy of itself), if under enough stress, until a replication limit is reached (too many "replicant" dCAs in the layer vs the size of the layer below).
+* A dCA replicates (makes an identical copy of itself), if it has enough fullness to split and integrity to bestow, until a replication limit is reached (too many "replicant" dCAs in the layer vs the size of the layer below).
 
-* A dCA that has stopped replicating switches to division (it becomes "mitotic") unless it is already "mature" (a mature dCA has a small umwelt that can not be further divided).
+* A dCA that has stopped replicating switches to division (it becomes "mitotic"), if it has enough fullness to split and integrity to bestow, unless it is already "mature" (a mature dCA has a small umwelt that can not be further divided).
 
-* A mitotic dCA splits into 2 "daughter" dCAs if under stress. It splits at a "joint", dividing its umwelt and cognitive state where possible. Causal theories and some elements of its cognitive state may be lost because of the partition. A "joint" is a way of dividing a dCA into two that minimizes loss.
+* A mitotic dCA splits into 2 "daughter" dCAs. It splits at a "joint", dividing its umwelt and cognitive state where possible. Causal theories and some elements of its cognitive state may be lost because of the partition. A "joint" is a way of dividing a dCA into two that minimizes loss.
 
-* The "daughter" dCAs born from division each replicate under stress until they reach the replication limit and become mitotic, unless they are already "mature" (they are then "end-of-line" dCAs).
+* The "daughter" dCAs born from division each replicate until they reach the replication limit and become mitotic, unless they are already "mature" (they are then "end-of-line" dCAs).
 
 * "Replicant" dCAs and "daughter" dCAs differentiate over time because of non-deterministic causal theory generation but also from non-determinism in making predictions, unifying percepts, making plans, etc.
 
-* A dCA remembers its lineage (the sequence of replications and divisions that led to it from the "stem" dCA in its layer) even though it differentiates. This allows counting toward replication limits.
-
-* A dCA dies if it has been a source of stress for too many consecutive timeframes.
+* A dCA dies if it runs out of fullness or integrity.
 
 * The death of a dCA and its removal from a layer may turn replication back on for some dCAs in that layer (if they fall below their replication limit).
