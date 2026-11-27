@@ -1,22 +1,28 @@
 # An economy of mind
 
-The mind of a robot is a collective of Cognition Actors (cognition processes) that interact with each other and, directly or indirectly, with the robot's habitat.
+The mind of a robot is a shifting collective of networked Cognition Actors (cognition processes). Cognition Actors interact with one another and, directly or indirectly, with the robot's habitat. The goal of the collective is to learn from its experiences exploring/exploiting its habitat, adapt from what it learns and, hopefully, become competent at surviving.
 
-There are two main kinds of Cognition Actors (CAs), static CAs (sensor and effector CAs) that interface permanently and directly with the robot's sensors and effectors, and transient dynamic CAs that interact with CAs "one level down" in their umwelts. Together, static and dynamic CA form an abstraction hierarchy of cognitive processes.
+There are two main kinds of Cognition Actors (CAs), static CAs (sensor and effector CAs) and dynamic CAs. Together, static and dynamic CA grow an abstraction hierarchy of cognitive processes. Static CAs, at the bottom of the hierarchy, interface with the robot's sensors and effectors. Dynamic CAs, in the layers above, are transient and interact with CAs "one level down" composing their umwelts.
 
-When a robot is first activated, the initial abstraction hierarchy consists of a full set of static CAs (covering all of the robot's sensors and effector) at the bottom layer and of a single, fully energized dynamic CA one layer up, with all static CAs in its umwelt. The collective grows from CAs creating other CAs by replication (a CA copies itself), division (a CA cuts itself in two) and elevation (a CA is created one level up). It shrinks from dynamic CAs dying because of empty fullness or integrity.
+When a robot is first activated, the initial abstraction hierarchy consists of a full set of static CAs at the bottom (one for each of the robot's sensors and effectors), and of a single dynamic CA one layer up. This first dynamic CA initially has all the static CAs below as its umwelt. The collective grows when dynamic CAs create other dynamic CAs by replication (a CA copies itself), division (a CA cuts itself in two) and elevation (a CA creates a parent one level up).
 
-A dynamic CA starts life with a certain level of wellbeing: full integrity (health), average engagement (expected usefulness), and some degree of fullness (energy reserves) based on the circumstances of its birth.
+The collective shrinks when dynamic CAs die and are removed from the collective. The death of a dynamic CA may open up "space" for new CAs to be created, thus enabling the collective to explore a space of possible organizations. Static CAs never die but may become temporarily inoperative.
 
-Each CA in the collective of CAs gains and loses wellbeing as it operates and interacts with other CAs or the robot's habitat. An effector CA that loses all integrity or fullness becomes temporarily "offline" until it regains energy and health, whereas a dynamic CA outright dies and is removed from the collective, eventually to be replaced by other dynamic CAs. Sensor CAs are always operative (their wellbeing is always full).
+A dynamic CA, when created, starts life with a given level of wellbeing. Wellbeing is composed of three dimensions: fullness(energy level), integrity (health) and engagement (usefullness score). When added to the collective, a new dynamic CA is given full integrity (perfect bill of health), average engagement (moderate expectations of usefulness), and some degree of fullness (more or fewer energy reserves). How wellbeing constrains a CA and what causes each of its dimensions to fluctuate set up the conditions for an "economy of mind".
 
-Fullness is spent by a CA to cover its ongoing "operating costs" and to regain its full integrity when diminished. Fullness is gained from static CAs finding food in the habitat and from CAs sharing surpluses with their entourage (parent and umwelt CAs). Integrity is lost due to habitat-caused damage (collisions, poisoning) and general from wear an tear. Engagement rises and falls as a measure of the CA's demonstrated usefulness.
+CAs gain and lose integrity as they operate and interact with the robot's habitat. An effector or sensor CA lose integrity from general "wear and tear". Habitat-caused damage (collisions or poisoning) cause a loss of integrity to propagate throughout the collective. A static CA (sensor or effector) that loses all integrity or fullness becomes temporarily "offline" until it regains energy and health. A dynamic CA losing all fullness or integrity dies.
 
-The energy dynamics (economics) leading to the wellbeing gains and losses of CAs drive the collective to search for a competent organization (morphology) that can keep all CAs supplied with enough fullness to survive and thrive. A key driver is usefulness to other CAs in the collective, as measured by the engagement aspect of a CA's wellbeing. A CA is rewarded with fullness from other CAs for being useful and punished with deprivation for being useless.
+The original dynamic CA starts life with maximum fullness whereas dynamic CAs created by other CAs start with a measure of fullness that depends on the circumstances of their birth. Fullness is then spent to cover "operating costs" (which grow with the size of the umwelt) and to regain integrity when it is diminished (a CA spends fullness to repair itself).
+
+Fullness enters the collective from static CAs finding food in the habitat. Fullness is distributed throughout the collective from CAs sharing what they can with parent and umwelt CAs (their entourage). How much fullness a CA is allowed to receive from others depends on how useful it is to the collective. Each dynamic CA keeps an updated engagement score reflecting its demonstrated usefulness. A CA is rewarded with fullness from other CAs for being useful. It is punished with deprivation for being useless. The usefulness of sensor and effector CAs is never in question so they implicitly maintain a permanent, maximum engagement score.
+
+A CA with a persistently diminishing engagement score will look to creating a CA, if it can, as a way to avoid looming oblivion from "unworthiness". Creating a new CA is rewarded with an immediate boost to the engagement score; the CA does a great service to the collective by growing it. This enables the CA to draw a greater share of fullness from its entourage, at least for a while. If it divides, it further benefits from lowering its possibly unsustainable operating cost (a smaller umwelt means a smaller operating cost). If it elevates a parent CA, it creates an additional CA it can be useful to thus helping raise its engagment score. There is a cost however to creating a new CA. The creating CA gives half of its fullness to the CA it creates when it replicates or divides itself, and it gives as much as it survivably can to the CA it creates anew (it's not a copy) and elevates as its parent.
+
+The system dynamics of wellbeing gains and losses drive and guide the collective in its search for a competent organization, one that finds food reliably, economically and safely, with all CAs "pulling their weight".
 
 ## How a CA gains and loses wellbeing
 
-The following details what makes the wellbeing of a CA fluctuate throughout its life.
+The following details what makes wellbeing fluctuate throughout the life of a CA.
 
 ### Losing fullness
 
@@ -24,30 +30,30 @@ A dynamic CA loses fullness:
 
 * from donating some of it (within self-preservation limits) to more needy CAs in its entourage
 * from healing itself (integrity goes up by fullness going down)
-* from splitting it in division (50-50%), replication (50-50%) or elevation (donating all it can afford to)
-* from "operating" (recurring, per-lifecycle loss is proportional to umwelt size)
+* from splitting it in division (50-50%), replication (50-50%) or elevation (donating all it can afford)
+* from "operating" (recurring, per-lifecycle loss proportional to umwelt size)
 
-An effector CA loses fullness with each executed actuation.
+Effector and sensor CAs also expend fullness to repair the integrity lost from operation (from wear and tear).
 
 ### Gaining fullness
 
-A CA, static or dynamic, gains fullness from entourage CAs who have more and donate some to it. Diffusion favors CAs with higher engagement (engagement is rewarded); the maximum fullness a CA can receive is proportional to its engagement, and a CA within empty engagement receives no fullness from diffusion. A static CA's engagement always stays at maximum.
+A CA, static or dynamic, gains fullness from entourage CAs who have more and can donate some. Diffusion favors CAs with higher engagement (engagement is rewarded); the maximum fullness a CA can receive is proportional to its engagement. A CA within empty engagement receives no fullness from diffusion; a state to be avoided at all costs. A static CA's engagement always stays at maximum.
 
-A sensor CA reading the right color (the color of food) increases its fullness. This is how energy from the habitat is transferred to the robot. This fullness is then distributed throughout the collective of CAs via diffusion.
+A sensor CA reading the right color (the color of food) increases its fullness. Any amount beyond maximum fullness is immediately offered to parent CAs based on their last communicated needs. If some of the surplus cannot be offloaded to the parent CAs, it is lost. The parent CA's fullness is then distributed throughout the collective of CAs via diffusion, making room for them to receive more from the sensor CA. This is how energy from the habitat is transferred to the robot's society of mind.
 
 ### Losing integrity
 
-A sensor CA detecting touch (collision) or reading the wrong color (ingesting poison) causes its parents to immediately lose some of their integrity.
+A sensor CA detecting touch (collision) or reading the wrong color (ingesting poison) causes *its parents* to immediately lose some of their integrity.
 
-A percentage of this loss of integrity by a dynamic CA is communicated to the dynamic CAs in its entourage, and so on to others (without circularity). The loss of integrity originating at a sensor CA eventually reaches all dynamic CAs in the collective, dampened with "umwelt distance" from the source.
+A percentage of this loss of integrity by a dynamic CA propagates by being communicated to the dynamic CAs in its entourage, and so on to others (without circularity). The loss of integrity originating at a sensor CA eventually reaches all dynamic CAs in the collective, dampened by the "umwelt distance" from the originating sensor CA.
 
 ### Gaining integrity
 
-A dynamic CA regains lost integrity (heals) by expending some of its fullness, as long as this would not exhaust it. A dynamic CA without sufficient fullness won't heal itself until it acquires sufficient fullness.
+A dynamic CA regains lost integrity (heals) by spending some of its fullness, as long as this does not exhaust it. A dynamic CA without sufficient fullness won't heal itself until it acquires sufficient fullness.
 
 ### Losing engagement
 
-A dynamic CA loses a small percentage of its engagement measure with each of its lifecycle; usefulness to others is perishable and must be constantly demonstrated.
+A dynamic CA loses a small percentage of its engagement score with each of its lifecycle; usefulness to others is perishable and must be constantly demonstrated.
 
 ### Gaining engagement
 
@@ -58,36 +64,70 @@ A dynamic CA increases its engagement score by:
 * sending prediction errors (correcting others)
 * executing directives (being actively useful to others)
 * holding affordances (being reliable for others)
-* initiating division, replication or elevation (creating others)
+* initiating division, replication or elevation (benefiting the collective by growing it)
 
-## How energy dynamics shape the morphology of the collective
+## How energy dynamics shape the collective
 
 ### Constraints
 
-A dynamic CA dies if it has lost all integrity or fullness and an effector CA is inoperative while it has no integrity or no fullness. Diffusion is the only source of fullness for most CAs.
+A dynamic CA dies if it has lost all integrity or fullness. A static CA does not but is inoperative while it has no integrity or no fullness.
 
-A dynamic CA receives receives fullness in proportion to its engagement score; being useful is rewarded and uselessness is punished.
+Diffusion is the only source of fullness for most CAs. A CA receives receives fullness in proportion to its engagement score; being useful is rewarded and uselessness is punished.
 
-The dynamic CA initiating the creation of another CA immediately maxes out its engagement score. It gets an engagement boost and so gets, at least a temporarily, a disproportionate share of diffusing fullness.
+The dynamic CA initiating the creation of another CA immediately maxes out its engagement score. This engagement boost entitles it to a full share of diffusing fullness, at least temporarily.
 
-A dynamic CA with a larger umwelt has a higher operating cost. It also has more children to diffuse fullness down to. It has, however, a higher chance of receiving fullness diffusing up. Two dynamic CAs with overlapping umwelt compete with each other for fullness diffusing up to them, but they share the burden of diffusing fullness down to their umwelts.
+A dynamic CA with a larger umwelt has a higher operating cost. It also has more children to diffuse fullness down to (more mouths to feed). It has, however, a higher chance of receiving fullness diffusing up from its umwelt. Two dynamic CAs with overlapping umwelts compete with each other for fullness diffusing up to them, but they share the burden of diffusing fullness down to their umwelts.
 
 ### Drivers
 
-A dynamic CA with a steadily diminishing engagement score is motivated to create another CA to restore its engagement score and forestall starving from receiving little to no diffusing fullness. It creates another dynamic CA either via replication (making a copy), division (cutting itself in two) or elevation (creating a new dynamic CA as its parent and the parent of all its siblings). The dynamic CA can not create another if it has insufficient fullness or integrity. If it waits until its engagement score is very low to create a new CA and restore its score, then it may never receive enough fullness to save itself.
+A dynamic CA with a steadily diminishing engagement score is motivated to create another CA to restore its engagement score and forestall starving from receiving little to no diffusing fullness. The dynamic CA creates another  either via replication (making a copy), division (cutting itself in two) or elevation (creating a fresh new dynamic CA as its parent and as the parent of all its siblings). A dynamic CA can not create another if it has insufficient fullness or integrity. If it waits until its engagement score is very low to create a new CA, it may never receive enough fullness to save itself.
 
-A dynamic CA chooses replication if fullness lost to operating costs is not greater than fullness coming in (it can afford its umwelt). The replicant gets half of the replicating CA's fullness.
+A dynamic CA chooses replication if it can afford its umwelt, that is, fullness lost to operating costs is not greater than fullness coming in. The replicant gets half of the replicating CA's fullness.
 
-A dynamic CA chooses division if it can't afford its large umwelt and must reduce its operating costs, and the umwelt can be divided into two umwelts with more than one CA in it. The resulting, smaller dynamic CAs each keep half the fullness of the original CA.
+A dynamic CA chooses division if it can't afford its large umwelt and must reduce its operating costs. It can divide only if its umwelt can be split into two umwelts with more than one CA in each. The resulting, smaller dynamic CAs each keep half the fullness of the original CA. Both now have lower operating costs.
 
-A dynamic CA chooses elevation if it can no longer divide and has no parent. It creates a new CA as its parent (and the parent of all its siblings) and donates to it as much fullness as it can spare. It is worth the price though because, by giving itself a parent, it creates opportunities to increase its engagement score (by answering predictions and executing directives from the parent) and it creates a path for fullness to diffuse down to it instead of only up.
+A dynamic CA chooses elevation if it can no longer divide and has no parent. It creates a new CA as its parent (and the parent of all its siblings) and donates to it as much fullness as it can spare. It is worth the price though because, by giving itself a parent and starting a new layer, it creates opportunities to increase its engagement score (by answering predictions and executing directives from the parent), It also creates a new path for fullness to diffuse to it, down instead of only up.
 
 ### Circle of Life
 
-A collective of CAs (a.k.a. society of mind) starts life with a full bottom layer of sensor and effector CAs, all sharing one dynamic CA as parent. Every CA is given a fully loaded wellbeing (maximum fullness, integrity and engagement).
+A collective of CAs starts life with a full bottom layer of sensor and effector CAs, all sharing one dynamic CA as parent.
 
-This initial dynamic CA goes through its repeating lifecycle, observing, perceiving, feeling and acting and is quickly driven to replicate and then divide to maintain a viable engagement score. Once division is no longer possible, one of the dynamic CAs will elevate a new CA as everyone's parent. This parent CA will also go through its repeated lifecycle will also undergo replication, division and elevation.
+This initial dynamic CA goes through its repeating lifecycle, observing, perceiving, feeling and acting and is quickly driven to replicate and then divide to maintain a viable engagement score. Once division is no longer possible, one of the dynamic CAs will elevate a new CA as everyone's parent. This parent CA will also go through its repeated lifecycle and soon undergo replication, division or elevation. An abstraction hierarchy of CAs grows.
 
-Some CA will have productive umwelts in terms fullness production but others won't. Eventually those that don't will die. If the only parent of static CA dies, the orphaned static CA seeks to rejoin the collective. It sends an "adopt me" event that all CAs in the layer above receive. Any CA without the orphaned CA in its umwelt immediately adopts it. This may enable a previously fully divided CA (one with 3 umwelt CAs) to divide again.
+Some CAs will have productive umwelts but others won't. Eventually those that don't will die. If the only parent of static CA dies, the orphaned static CA immediately rejoins the collective by being adopted by all dynamic CAs in the layer above that do not already have it in their umwelt. This may enable a previously fully divided CA (one with 3 umwelt CAs) to divide again. More importantly, it prevents the collective from losing access to the robot's sensors and effectors.
 
-If all dynamic CAs dies than the robot's mind is dead. Hopefully the collective will explore a space of organizations until it finds a competent one where the robot finds sufficient food and avoids damage so that the mind of the robot survives and thrives.
+If all dynamic CAs die then the robot's mind dies. Hopefully the collective will discover, before it starves, a competent organization, one that reliably finds food while avoiding excessive damage.
+
+## Wellbeing state diagram
+
+``` mermaid
+---
+title: Dynamic CA wellbeing changes
+---
+stateDiagram-v2
+    %% state integrity_lost <<choice>>
+    %% state fullness_lost <<choice>>
+    [*] --> active
+    active --> fullness_lost : operation
+    active --> fullness_lost : diffusion out
+    active --> fullness_gained : diffusion in
+    active --> integrity_lost : collision or poison
+    active --> engagement_lost : time passed
+    active --> engagement_gained : being useful
+    engagement_lost --> fullness_lost : less diffusion in
+    engagement_lost --> active
+    engagement_lost --> CA_created : replication, division or elevation
+    CA_created --> engagement_gained : reward
+    engagement_gained --> fullness_gained : more diffusion in
+    fullness_gained --> CA_created : energetic enough
+    integrity_gained --> CA_created : healthy enough
+    fullness_gained --> active
+    fullness_lost --> active
+    fullness_lost --> CA_dead : exhaustion
+    fullness_lost --> integrity_gained : repaired
+    integrity_lost --> fullness_lost : repairing
+    integrity_lost --> CA_dead : broken
+    integrity_gained --> active
+    CA_created --> active
+    CA_dead --> [*]
+```
