@@ -18,7 +18,7 @@ Fullness enters the collective from static CAs finding food in the habitat. Full
 
 A CA with a persistently diminishing engagement score will look to creating a CA, if it can, as a way to avoid looming oblivion from "unworthiness". Creating a new CA is rewarded with an immediate boost to the engagement score; the CA does a great service to the collective by growing it. This enables the CA to draw a greater share of fullness from its entourage, at least for a while. If it divides, it further benefits from lowering its possibly unsustainable operating cost (a smaller umwelt means a smaller operating cost). If it elevates a parent CA, it creates an additional CA it can be useful to thus helping raise its engagment score. There is a cost however to creating a new CA. The creating CA gives half of its fullness to the CA it creates when it replicates or divides itself, and it gives as much as it survivably can to the CA it creates anew (it's not a copy) and elevates as its parent.
 
-The system dynamics of wellbeing gains and losses drive and guide the collective in its search for a competent organization, one that finds food reliably, economically and safely, with all CAs "pulling their weight".
+The system dynamics of this economy of mind drive and constrain the collective in its search for a competent organization, one that finds food reliably, economically and safely, with all CAs "pulling their weight".
 
 ## How a CA gains and loses wellbeing
 
@@ -107,7 +107,8 @@ title: Dynamic CA wellbeing changes
 stateDiagram-v2
     %% state integrity_lost <<choice>>
     %% state fullness_lost <<choice>>
-    [*] --> active
+    [*] --> CA_created
+    CA_created --> active
     active --> fullness_lost : operation
     active --> fullness_lost : diffusion out
     active --> fullness_gained : diffusion in
