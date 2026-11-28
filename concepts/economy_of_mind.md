@@ -14,7 +14,7 @@ CAs gain and lose integrity as they operate and interact with the robot's habita
 
 The original dynamic CA starts life with maximum fullness whereas dynamic CAs created by other CAs start with a measure of fullness that depends on the circumstances of their birth. Fullness is then spent to cover "operating costs" (which grow with the size of the umwelt) and to regain integrity when it is diminished (a CA spends fullness to repair itself).
 
-Fullness enters the collective from static CAs finding food in the habitat. Fullness is distributed throughout the collective from CAs sharing what they can with parent and umwelt CAs (their entourage). How much fullness a CA is allowed to receive from others depends on how useful it is to the collective. Each dynamic CA keeps an updated engagement score reflecting its demonstrated usefulness. A CA is rewarded with fullness from other CAs for being useful. It is punished with deprivation for being useless. The usefulness of sensor and effector CAs is never in question so they implicitly maintain a permanent, maximum engagement score.
+Fullness enters the collective from static CAs detecting food in the habitat. Fullness is distributed throughout the collective from CAs sharing what they can with parent and umwelt CAs (their entourage). How much fullness a CA is allowed to receive from others depends on how useful it is to the collective. Each dynamic CA keeps an updated engagement score reflecting its demonstrated usefulness. A CA is rewarded with fullness from other CAs for being useful. It is punished with deprivation for being useless. The usefulness of sensor and effector CAs is never in question so they implicitly maintain a permanent, maximum engagement score.
 
 A CA with a persistently diminishing engagement score will look to creating a CA, if it can, as a way to avoid looming oblivion from "unworthiness". Creating a new CA is rewarded with an immediate boost to the engagement score; the CA does a great service to the collective by growing it. This enables the CA to draw a greater share of fullness from its entourage, at least for a while. If it divides, it further benefits from lowering its possibly unsustainable operating cost (a smaller umwelt means a smaller operating cost). If it elevates a parent CA, it creates an additional CA it can be useful to thus helping raise its engagment score. There is a cost however to creating a new CA. The creating CA gives half of its fullness to the CA it creates when it replicates or divides itself, and it gives as much as it survivably can to the CA it creates anew (it's not a copy) and elevates as its parent.
 
@@ -72,7 +72,7 @@ A dynamic CA increases its engagement score by:
 
 A dynamic CA dies if it has lost all integrity or fullness. A static CA does not but is inoperative while it has no integrity or no fullness.
 
-Diffusion is the only source of fullness for most CAs. A CA receives receives fullness in proportion to its engagement score; being useful is rewarded and uselessness is punished.
+Diffusion is the only source of fullness for most CAs. A CA receives fullness in proportion to its engagement score; being useful is rewarded and uselessness is punished.
 
 The dynamic CA initiating the creation of another CA immediately maxes out its engagement score. This engagement boost entitles it to a full share of diffusing fullness, at least temporarily.
 
