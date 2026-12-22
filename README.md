@@ -39,10 +39,40 @@ The code of the Karma project is currently found in these repositories
 * Karma Observer - TBD - Code providing an outsider's view on the robot's cognition
 * Karma Analyst - TBD - Code facilitating analysis of data gathered from running the robot
 
-Note: This project is 100% GenAI-free.
+## General setup (Ubuntu)
+
+1. Clone all of the above repositories under a common umbrella directory.
+2. Add this `init.pl` under `~/.config/swi-prolog`
+
+```prolog
+:- use_module(library(clpfd)).
+:- use_module(library(threadutil)).
+
+:- use_module(library(theme/dark)).
+:- set_test_options([output(always)]).
+
+% init.pl does not see environment variables set by .bashrc   
+% Set 'KARMA' to your umbrella directory for all karma sub-projects, for example   
+:- setenv('KARMA', '/home/your_username/Projects/karma').
+
+file_search_path(utils, Utils) :-
+        getenv('KARMA', Dir),
+        string_concat(Dir, '/karma_prolog_utils/code', Utils).
+file_search_path(actors, Actors) :-
+        getenv('KARMA', Dir),
+        string_concat(Dir, '/karma_actors/code', Actors).
+file_search_path(apperception, Apperception) :-
+        getenv('KARMA', Dir),
+        string_concat(Dir, '/karma_apperception/code', Apperception).
+file_search_path(agency, Agency) :-
+        getenv('KARMA', Dir),
+        string_concat(Dir, '/karma_agency/code', Agency).
+```
 
 ## Recommended reading
 
 * [The Autocomplete Delusion](https://substack.com/home/post/p-194564271) by Ananta Nair
 * ["Embodiment in Cognitive Systems: on the Mutual Dependence of Cognition & Robotics"](https://www.researchgate.net/publication/254400974_Embodiment_in_Cognitive_Systems_on_the_Mutual_Dependence_of_Cognition_Robotics) by David Vernon et al.
 * [The Apperception Engine](https://philpapers.org/archive/EVATA.pdf) by Richard Evans et al.
+
+***This project is 100% GenAI-free.***
